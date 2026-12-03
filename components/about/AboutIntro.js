@@ -13,10 +13,11 @@ export default function AboutIntro() {
             <br />
             Driven by Commitment.
           </h1>
-          <p className="mt-5 max-w-md text-xs leading-relaxed text-neutral-700">
-            Neyveli is a trusted name in the field of Fabrication, Erection and Industrial
-            Services. With years of experience and a skilled team, we have successfully executed
-            projects across various sectors through e-tendering.
+          <p className="mt-5 max-w-md text-xs leading-relaxed text-neutral-700 sm:text-sm">
+            Founded in October 2010 by Proprietor Dhandapani Santhoshkumar, Neyveli Engineering
+            Company is a trusted name in Structural Fabrication, Erection, Conveyor Belt Jointing,
+            Ash Handling Systems and Industrial Maintenance Works across power, cement and
+            petrochemical sectors.
           </p>
           <ul className="mt-6 space-y-3">
             {strengths.map((p) => (

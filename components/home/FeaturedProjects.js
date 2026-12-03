@@ -17,9 +17,12 @@ export default function FeaturedProjects() {
             className="overflow-hidden rounded-lg bg-white shadow-md ring-1 ring-black/5 transition hover:-translate-y-1 hover:shadow-lg"
           >
             <Photo src={p.image} alt={p.title} className="h-36 w-full" />
-            <div className="p-3">
+            <div className="p-3.5">
               <h3 className="text-xs font-bold text-maroon">{p.title}</h3>
-              <p className="mt-1 text-[11px] text-neutral-500">{p.place}</p>
+              <p className="mt-1 text-[11px] font-medium text-neutral-500">{p.place}</p>
+              {p.scope && (
+                <p className="mt-2 text-[11px] leading-relaxed text-neutral-600">{p.scope}</p>
+              )}
             </div>
           </article>
         ))}

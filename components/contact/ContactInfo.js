@@ -13,9 +13,9 @@ export default function ContactInfo() {
             <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-brand">
               <Icon size={16} />
             </span>
-            <span className="text-xs leading-relaxed">
+            <span className="min-w-0 text-xs leading-relaxed">
               {lines.map((l) => (
-                <span key={l} className="block">
+                <span key={l} className="block break-words">
                   {l}
                 </span>
               ))}

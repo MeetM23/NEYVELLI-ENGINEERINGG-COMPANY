@@ -13,21 +13,21 @@ export default function AboutPreview() {
             alt="Crane lifting steel on a construction site"
             className="h-72 w-full rounded-lg shadow-lg sm:h-96"
           />
-          <div className="bg-brand-gradient absolute -bottom-5 right-4 rounded-lg px-6 py-4 text-center text-white shadow-xl">
-            <div className="text-3xl font-extrabold">{stats[0].value}</div>
-            <div className="text-[11px]">{stats[0].label}</div>
+          <div className="bg-brand-gradient absolute -bottom-4 right-3 rounded-lg px-5 py-3 text-center text-white shadow-xl sm:-bottom-5 sm:right-4 sm:px-6 sm:py-4">
+            <div className="text-2xl font-extrabold sm:text-3xl">{stats[0].value}</div>
+            <div className="text-[11px]">Years of Experience</div>
           </div>
         </div>
 
         <div>
           <p className="text-xs font-bold uppercase text-brand">Who We Are</p>
           <h2 className="mt-2 text-2xl font-extrabold uppercase leading-tight text-maroon">
-            Built on Experience. Driven by Commitment.
+            Obsessed by Quality. Driven by Commitment.
           </h2>
           <p className="mt-4 text-xs leading-relaxed text-neutral-700 sm:text-sm">
-            Neyveli Fabrication &amp; Erection is a trusted engineering partner for industrial and
-            commercial projects. From the first drawing to the final handover, our skilled team
-            focuses on safe, precise and on-time execution, so you can focus on your business.
+            Established in October 2010, Neyveli Engineering Company is a trusted contractor for
+            structural fabrication, heavy equipment erection, conveyor gantries, ash handling
+            systems and annual plant maintenance across Tamil Nadu and India.
           </p>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {strengths.map((s) => (

@@ -37,8 +37,8 @@ export default function Footer() {
             <Logo />
           </Link>
           <p className="mt-4 max-w-xs leading-relaxed">
-            {siteConfig.name} delivers high-quality fabrication, erection, steel structure and
-            manpower supply services for industrial and commercial projects across India.
+            {siteConfig.name} (Est. 2010) delivers structural fabrication, equipment erection,
+            conveyor belt jointing and industrial maintenance works across Tamil Nadu &amp; India.
           </p>
           <SocialLinks className="mt-5 justify-start" />
         </div>
@@ -77,9 +77,9 @@ export default function Footer() {
                 <span className="mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full bg-brand text-white">
                   <Icon size={13} />
                 </span>
-                <span className="leading-relaxed">
+                <span className="min-w-0 leading-relaxed">
                   {lines.map((l) => (
-                    <span key={l} className="block">
+                    <span key={l} className="block break-words">
                       {l}
                     </span>
                   ))}

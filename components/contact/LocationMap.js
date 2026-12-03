@@ -4,8 +4,8 @@ export default function LocationMap() {
   return (
     <div className="relative flex h-full min-h-[320px] flex-col overflow-hidden rounded-lg bg-white shadow-xl">
       <iframe
-        title="Neyveli Fabrication & Erection Location Map"
-        src="https://maps.google.com/maps?q=Industrial+Estate,+Guindy,+Chennai,+Tamil+Nadu&t=&z=14&ie=UTF8&iwloc=&output=embed"
+        title="Neyveli Engineering Company Location Map"
+        src="https://maps.google.com/maps?q=Seerangkuppam,+Mettukuppam,+Neyveli,+Cuddalore,+Tamil+Nadu+607802&t=&z=13&ie=UTF8&iwloc=&output=embed"
         className="h-full min-h-[280px] w-full border-0 flex-1"
         loading="lazy"
         allowFullScreen

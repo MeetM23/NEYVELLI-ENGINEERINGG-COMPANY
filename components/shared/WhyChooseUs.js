@@ -7,7 +7,7 @@ export default function WhyChooseUs() {
       <div className="section-container py-14">
         <SectionHeading
           light
-          title="Why Choose Neyveli"
+          title="Why Choose Neyveli Engineering Company"
           subtitle="What you can count on when we take up your project."
         />
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
